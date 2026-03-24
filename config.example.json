@@ -1,0 +1,5 @@
+{
+  "port": 8765,
+  "claude_app_path": "/Applications/Claude.app",
+  "process_name": "Claude"
+}
